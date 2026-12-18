@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ohseasonhan-coder.github.io/chopato-media/sitemap.xml
